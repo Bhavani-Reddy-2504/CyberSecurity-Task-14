@@ -1,0 +1,45 @@
+Task 14 – Linux Hardening Analysis
+
+Objective:
+Improve Linux system security by applying hardening configurations.
+
+Security Improvements Implemented:
+
+1. Root SSH login disabled
+   - Prevents direct administrative access over SSH
+   - Reduces brute-force attack risk
+
+2. Firewall configured (UFW)
+   - Default deny incoming traffic
+   - Explicit SSH rule
+   - Active firewall status verified
+
+3. System updates performed
+   - Latest security patches installed
+   - Reduced vulnerability exposure
+
+4. Unnecessary services reviewed
+   - Reduced attack surface
+   - Improved system performance
+
+5. Sensitive file permissions secured
+   - /etc/shadow permission set to 640
+   - Restricted access to authentication data
+
+6. Log monitoring enabled
+   - journalctl used for system auditing
+   - last command used for login review
+   - SSH logs inspected
+
+Security Impact:
+These measures reduce:
+- Unauthorized remote access
+- Privilege escalation risk
+- Exposure to unpatched vulnerabilities
+- Unauthorized file access
+- Lack of audit visibility
+
+Final Assessment:
+The system is hardened according to standard Linux security practices.
+All 8 task hints were successfully implemented.
+Overall security posture significantly improved.
